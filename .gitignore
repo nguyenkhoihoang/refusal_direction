@@ -2,3 +2,5 @@
 .env
 __pycache__/
 venv
+pipeline/runs/*
+*.log
