@@ -4,3 +4,4 @@ __pycache__/
 venv
 pipeline/runs/*
 *.log
+truth_direction/runs/*
